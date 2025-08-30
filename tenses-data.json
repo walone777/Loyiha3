@@ -1,0 +1,964 @@
+{
+  "tenses": {
+    "present_simple": {
+      "id": "present_simple",
+      "name": {
+        "en": "Present Simple",
+        "uz": "Oddiy Hozirgi Zamon"
+      },
+      "theory": {
+        "en": {
+          "description": "The Present Simple tense is used to express habits, general truths, repeated actions, and permanent situations.",
+          "structure": {
+            "positive": "Subject + base form of verb (+ s/es for 3rd person singular)",
+            "negative": "Subject + do/does + not + base form of verb",
+            "question": "Do/Does + subject + base form of verb?"
+          },
+          "usage": [
+            "Daily routines and habits",
+            "General truths and facts",
+            "Scheduled events in the future",
+            "Permanent situations"
+          ]
+        },
+        "uz": {
+          "description": "Oddiy hozirgi zamon odatlarni, umumiy haqiqatlarni, takrorlanuvchi harakatlarni va doimiy holatlarni ifodalash uchun ishlatiladi.",
+          "structure": {
+            "positive": "Ega + fe'lning asosiy shakli (3-shaxs birlikda +s/es)",
+            "negative": "Ega + do/does + not + fe'lning asosiy shakli",
+            "question": "Do/Does + ega + fe'lning asosiy shakli?"
+          },
+          "usage": [
+            "Kundalik tartib va odatlar",
+            "Umumiy haqiqatlar va faktlar",
+            "Kelajakdagi rejalashtirilgan voqealar",
+            "Doimiy holatlar"
+          ]
+        }
+      },
+      "examples": [
+        {
+          "en": "I work in a bank.",
+          "uz": "Men bankda ishlayman.",
+          "type": "positive"
+        },
+        {
+          "en": "She doesn't like coffee.",
+          "uz": "U qahva yoqtirmaydi.",
+          "type": "negative"
+        },
+        {
+          "en": "Do you speak English?",
+          "uz": "Siz ingliz tilida gaplashasizmi?",
+          "type": "question"
+        }
+      ],
+      "time_markers": [
+        {"en": "always", "uz": "doimo"},
+        {"en": "usually", "uz": "odatda"},
+        {"en": "often", "uz": "tez-tez"},
+        {"en": "sometimes", "uz": "ba'zan"},
+        {"en": "never", "uz": "hech qachon"},
+        {"en": "every day", "uz": "har kuni"},
+        {"en": "on Sundays", "uz": "yakshanba kunlari"}
+      ],
+      "sentence_patterns": [
+        { "pattern": "I/You/We/They + verb", "example": "They study hard." },
+        { "pattern": "He/She/It + verb + s/es", "example": "She works here." },
+        { "pattern": "Subject + don't/doesn't + verb", "example": "I don't smoke." },
+        { "pattern": "I + always + verb", "example": "I always wake up early." },
+        { "pattern": "She + usually + verbs", "example": "She usually drinks tea." },
+        { "pattern": "We + often + verb", "example": "We often go to the cinema." },
+        { "pattern": "They + sometimes + verb", "example": "They sometimes cook dinner." },
+        { "pattern": "He + never + verbs", "example": "He never lies." },
+        { "pattern": "Do + I/you/we/they + verb?", "example": "Do you play tennis?" },
+        { "pattern": "Does + he/she/it + verb?", "example": "Does he live here?" }
+      ],
+      "test_questions": [
+        {
+          "question": "She _____ to school every day.",
+          "options": ["go", "goes", "going", "went"],
+          "correct": 1,
+          "explanation": "Use 'goes' because 'she' is 3rd person singular."
+        },
+        {
+          "question": "_____ you like pizza?",
+          "options": ["Do", "Does", "Are", "Is"],
+          "correct": 0,
+          "explanation": "'Do' is used with I/you/we/they in questions."
+        },
+        {
+          "question": "I _____ watch TV in the evening.",
+          "options": ["doesn't", "don't", "am not", "isn't"],
+          "correct": 1,
+          "explanation": "'Don't' is used with I/you/we/they in negative sentences."
+        },
+        {
+          "question": "My brother _____ football every weekend.",
+          "options": ["play", "plays", "playing", "played"],
+          "correct": 1,
+          "explanation": "Use 'plays' because 'my brother' is 3rd person singular."
+        },
+        {
+          "question": "The sun _____ in the east.",
+          "options": ["rise", "rises", "rising", "rose"],
+          "correct": 1,
+          "explanation": "Use 'rises' for general facts with 3rd person singular."
+        },
+        {
+          "question": "_____ they speak English?",
+          "options": ["Does", "Do", "Are", "Is"],
+          "correct": 1,
+          "explanation": "'Do' is used with 'they' in Present Simple questions."
+        },
+        {
+          "question": "We _____ coffee in the morning.",
+          "options": ["drinks", "drink", "drinking", "drunk"],
+          "correct": 1,
+          "explanation": "Use 'drink' with I/you/we/they."
+        },
+        {
+          "question": "She _____ like spicy food.",
+          "options": ["don't", "doesn't", "isn't", "aren't"],
+          "correct": 1,
+          "explanation": "'Doesn't' is used with he/she/it in negative sentences."
+        },
+        {
+          "question": "_____ your father work in a bank?",
+          "options": ["Do", "Does", "Is", "Are"],
+          "correct": 1,
+          "explanation": "'Does' is used with 3rd person singular in questions."
+        },
+        {
+          "question": "I always _____ my homework after dinner.",
+          "options": ["does", "do", "doing", "did"],
+          "correct": 1,
+          "explanation": "Use 'do' with I/you/we/they."
+        }
+      ]
+    },
+    "present_continuous": {
+      "id": "present_continuous",
+      "name": {
+        "en": "Present Continuous",
+        "uz": "Davomli Hozirgi Zamon"
+      },
+      "theory": {
+        "en": {
+          "description": "The Present Continuous tense is used to describe actions happening now or temporary situations.",
+          "structure": {
+            "positive": "Subject + am/is/are + verb + ing",
+            "negative": "Subject + am/is/are + not + verb + ing",
+            "question": "Am/Is/Are + subject + verb + ing?"
+          },
+          "usage": [
+            "Actions happening right now",
+            "Temporary situations",
+            "Future plans",
+            "Changing situations"
+          ]
+        },
+        "uz": {
+          "description": "Davomli hozirgi zamon hozir sodir bo'layotgan harakatlarni yoki vaqtinchalik holatlarni tasvirlash uchun ishlatiladi.",
+          "structure": {
+            "positive": "Ega + am/is/are + fe'l + ing",
+            "negative": "Ega + am/is/are + not + fe'l + ing",
+            "question": "Am/Is/Are + ega + fe'l + ing?"
+          },
+          "usage": [
+            "Hozir sodir bo'layotgan harakatlar",
+            "Vaqtinchalik holatlar",
+            "Kelajak rejalar",
+            "O'zgarayotgan holatlar"
+          ]
+        }
+      },
+      "examples": [
+        {
+          "en": "I am reading a book now.",
+          "uz": "Men hozir kitob o'qiyapman.",
+          "type": "positive"
+        },
+        {
+          "en": "She is not working today.",
+          "uz": "U bugun ishlamayapti.",
+          "type": "negative"
+        },
+        {
+          "en": "Are you coming to the party?",
+          "uz": "Siz ziyofatga kelayapsizmi?",
+          "type": "question"
+        }
+      ],
+      "time_markers": [
+        {"en": "now", "uz": "hozir"},
+        {"en": "at the moment", "uz": "hozircha"},
+        {"en": "currently", "uz": "hozirda"},
+        {"en": "today", "uz": "bugun"},
+        {"en": "this week", "uz": "bu hafta"},
+        {"en": "right now", "uz": "ayni paytda"}
+      ],
+      "sentence_patterns": [
+        { "pattern": "I + am + verb + ing", "example": "I am writing." },
+        { "pattern": "He/She/It + is + verb + ing", "example": "She is singing." },
+        { "pattern": "You/We/They + are + verb + ing", "example": "They are playing." },
+        { "pattern": "I + am + not + verb + ing", "example": "I am not sleeping." },
+        { "pattern": "She + is + not + verb + ing", "example": "She is not cooking." },
+        { "pattern": "We + are + not + verb + ing", "example": "We are not watching TV." },
+        { "pattern": "Am + I + verb + ing?", "example": "Am I talking too loud?" },
+        { "pattern": "Is + he/she/it + verb + ing?", "example": "Is he working today?" },
+        { "pattern": "Are + you/we/they + verb + ing?", "example": "Are you listening?" },
+        { "pattern": "Subject + am/is/are + verb + ing + now", "example": "They are studying now." }
+      ],
+      "test_questions": [
+        {
+          "question": "Look! The children _____ in the garden.",
+          "options": ["play", "plays", "are playing", "played"],
+          "correct": 2,
+          "explanation": "Use Present Continuous for actions happening right now."
+        },
+        {
+          "question": "I _____ to music right now.",
+          "options": ["listen", "am listening", "listened", "listening"],
+          "correct": 1,
+          "explanation": "'Am listening' shows an action happening at the moment of speaking."
+        },
+        {
+          "question": "_____ she studying for the exam?",
+          "options": ["Does", "Do", "Is", "Are"],
+          "correct": 2,
+          "explanation": "'Is' is used with 'she' in Present Continuous questions."
+        },
+        {
+          "question": "We _____ dinner at the moment.",
+          "options": ["have", "having", "are having", "had"],
+          "correct": 2,
+          "explanation": "Use 'are having' for actions happening now."
+        },
+        {
+          "question": "He _____ football today because it's raining.",
+          "options": ["doesn't play", "isn't playing", "don't play", "aren't playing"],
+          "correct": 1,
+          "explanation": "'Isn't playing' shows a temporary situation."
+        },
+        {
+          "question": "_____ you coming to the party tonight?",
+          "options": ["Do", "Does", "Are", "Is"],
+          "correct": 2,
+          "explanation": "'Are' is used with 'you' in Present Continuous questions."
+        },
+        {
+          "question": "My sister _____ a new job next month.",
+          "options": ["starts", "is starting", "start", "starting"],
+          "correct": 1,
+          "explanation": "Present Continuous can be used for future arrangements."
+        },
+        {
+          "question": "The weather _____ warmer these days.",
+          "options": ["gets", "is getting", "get", "getting"],
+          "correct": 1,
+          "explanation": "'Is getting' shows a changing situation."
+        },
+        {
+          "question": "I _____ my homework. I'm watching TV.",
+          "options": ["don't do", "am not doing", "doesn't do", "isn't doing"],
+          "correct": 1,
+          "explanation": "'Am not doing' shows what you're not doing right now."
+        },
+        {
+          "question": "They _____ hard for their exams this week.",
+          "options": ["study", "studies", "are studying", "studied"],
+          "correct": 2,
+          "explanation": "Present Continuous for temporary actions over a period."
+        }
+      ]
+    },
+    "present_perfect": {
+      "id": "present_perfect",
+      "name": {
+        "en": "Present Perfect",
+        "uz": "Tugallangan Hozirgi Zamon"
+      },
+      "theory": {
+        "en": {
+          "description": "The Present Perfect tense connects the past with the present, showing completed actions with present relevance.",
+          "structure": {
+            "positive": "Subject + have/has + past participle",
+            "negative": "Subject + have/has + not + past participle",
+            "question": "Have/Has + subject + past participle?"
+          },
+          "usage": [
+            "Completed actions with present results",
+            "Life experiences",
+            "Actions that started in the past and continue",
+            "Recent actions"
+          ]
+        },
+        "uz": {
+          "description": "Tugallangan hozirgi zamon o'tmish va hozirgi vaqtni bog'laydi, hozirgi paytga ta'sir etuvchi tugallangan harakatlarni ko'rsatadi.",
+          "structure": {
+            "positive": "Ega + have/has + fe'lning 3-shakli",
+            "negative": "Ega + have/has + not + fe'lning 3-shakli",
+            "question": "Have/Has + ega + fe'lning 3-shakli?"
+          },
+          "usage": [
+            "Hozirgi natijaga ega bo'lgan tugallangan harakatlar",
+            "Hayotiy tajribalar",
+            "O'tmishda boshlangan va davom etayotgan harakatlar",
+            "Yaqinda sodir bo'lgan harakatlar"
+          ]
+        }
+      },
+      "examples": [
+        {
+          "en": "I have finished my homework.",
+          "uz": "Men uy ishimni tugatdim.",
+          "type": "completed_action"
+        },
+        {
+          "en": "She has never been to Paris.",
+          "uz": "U hech qachon Parijda bo'lmagan.",
+          "type": "experience"
+        },
+        {
+          "en": "Have you seen this movie?",
+          "uz": "Siz bu filmni ko'rganmisiz?",
+          "type": "question"
+        }
+      ],
+      "time_markers": [
+        {"en": "already", "uz": "allaqachon"},
+        {"en": "just", "uz": "hozirgina"},
+        {"en": "yet", "uz": "hali"},
+        {"en": "never", "uz": "hech qachon"},
+        {"en": "ever", "uz": "hech qachon"},
+        {"en": "since", "uz": "dan beri"},
+        {"en": "for", "uz": "davomida"},
+        {"en": "recently", "uz": "yaqinda"}
+      ],
+      "sentence_patterns": [
+        { "pattern": "I/You/We/They + have + past participle", "example": "They have traveled abroad." },
+        { "pattern": "He/She/It + has + past participle", "example": "She has completed the task." },
+        { "pattern": "Subject + haven't/hasn't + past participle", "example": "I haven't seen him." },
+        { "pattern": "I + have + already + past participle", "example": "I have already finished." },
+        { "pattern": "She + has + just + past participle", "example": "She has just left." },
+        { "pattern": "Have + you + ever + past participle?", "example": "Have you ever been abroad?" },
+        { "pattern": "Has + he/she + past participle + yet?", "example": "Has she arrived yet?" },
+        { "pattern": "We + have + never + past participle", "example": "We have never seen this movie." },
+        { "pattern": "They + have + past participle + since", "example": "They have lived here since 2010." },
+        { "pattern": "I + have + past participle + for", "example": "I have worked here for 5 years." }
+      ],
+      "test_questions": [
+        {
+          "question": "I _____ my keys. I can't find them anywhere.",
+          "options": ["lose", "lost", "have lost", "am losing"],
+          "correct": 2,
+          "explanation": "Use Present Perfect when the action affects the present situation."
+        },
+        {
+          "question": "_____ you ever _____ sushi?",
+          "options": ["Do/eat", "Have/eaten", "Did/eat", "Are/eating"],
+          "correct": 1,
+          "explanation": "Use Present Perfect with 'ever' to ask about life experiences."
+        },
+        {
+          "question": "She _____ finished her project yet.",
+          "options": ["hasn't", "didn't", "doesn't", "isn't"],
+          "correct": 0,
+          "explanation": "'Hasn't' is used with Present Perfect and 'yet' in negative sentences."
+        },
+        {
+          "question": "We _____ in this city since 2015.",
+          "options": ["live", "lived", "have lived", "are living"],
+          "correct": 2,
+          "explanation": "Use Present Perfect with 'since' for actions that started in the past and continue."
+        },
+        {
+          "question": "_____ he already _____ his homework?",
+          "options": ["Does/do", "Has/done", "Did/do", "Is/doing"],
+          "correct": 1,
+          "explanation": "Use Present Perfect with 'already' for completed actions."
+        },
+        {
+          "question": "I _____ never _____ such a beautiful place.",
+          "options": ["do/see", "have/seen", "did/see", "am/seeing"],
+          "correct": 1,
+          "explanation": "Present Perfect with 'never' for life experiences."
+        },
+        {
+          "question": "They _____ just _____ from their vacation.",
+          "options": ["do/return", "have/returned", "did/return", "are/returning"],
+          "correct": 1,
+          "explanation": "Use Present Perfect with 'just' for recent actions."
+        },
+        {
+          "question": "_____ you _____ your lunch yet?",
+          "options": ["Do/eat", "Have/eaten", "Did/eat", "Are/eating"],
+          "correct": 1,
+          "explanation": "Present Perfect with 'yet' in questions about completed actions."
+        },
+        {
+          "question": "She _____ three books this month.",
+          "options": ["reads", "read", "has read", "is reading"],
+          "correct": 2,
+          "explanation": "Present Perfect for actions completed in an unfinished time period."
+        },
+        {
+          "question": "The train _____ already _____.",
+          "options": ["does/leave", "has/left", "did/leave", "is/leaving"],
+          "correct": 1,
+          "explanation": "Present Perfect with 'already' for completed actions with present relevance."
+        }
+      ]
+    },
+    "present_perfect_continuous": {
+      "id": "present_perfect_continuous",
+      "name": {
+        "en": "Present Perfect Continuous",
+        "uz": "Tugallangan Davomli Hozirgi Zamon"
+      },
+      "theory": {
+        "en": {
+          "description": "The Present Perfect Continuous tense emphasizes the duration of an action that started in the past and continues to the present.",
+          "structure": {
+            "positive": "Subject + have/has + been + verb + ing",
+            "negative": "Subject + have/has + not + been + verb + ing",
+            "question": "Have/Has + subject + been + verb + ing?"
+          },
+          "usage": ["Actions continuing from past to present", "Emphasizing duration", "Recent activities with visible results"]
+        },
+        "uz": {
+          "description": "Tugallangan davomli hozirgi zamon o'tmishda boshlangan va hozirgi vaqtgacha davom etayotgan harakatning davomiyligini ta'kidlaydi.",
+          "structure": {
+            "positive": "Ega + have/has + been + fe'l + ing",
+            "negative": "Ega + have/has + not + been + fe'l + ing",
+            "question": "Have/Has + ega + been + fe'l + ing?"
+          },
+          "usage": ["O'tmishdan hozirgi vaqtgacha davom etayotgan harakatlar", "Davomiylikni ta'kidlash", "Ko'rinadigan natijalari bor yaqinda sodir bo'lgan faoliyat"]
+        }
+      },
+      "examples": [
+        {"en": "I have been studying English for 3 hours.", "uz": "Men 3 soatdan beri ingliz tilini o'rganayapman.", "type": "duration"},
+        {"en": "She has been working here since 2020.", "uz": "U 2020 yildan beri bu yerda ishlayapti.", "type": "continuous"},
+        {"en": "Have you been waiting long?", "uz": "Siz uzoq vaqtdan beri kutayapsizmi?", "type": "question"}
+      ],
+      "time_markers": [
+        {"en": "for", "uz": "davomida"},
+        {"en": "since", "uz": "dan beri"},
+        {"en": "all day", "uz": "kun bo'yi"},
+        {"en": "lately", "uz": "so'nggi paytlarda"},
+        {"en": "recently", "uz": "yaqinda"},
+        {"en": "how long", "uz": "qancha vaqt"}
+      ],
+      "sentence_patterns": [
+        {"pattern": "I/You/We/They + have been + verb + ing", "example": "They have been practicing."},
+        {"pattern": "He/She/It + has been + verb + ing", "example": "She has been cooking."},
+        {"pattern": "I + have been + verb + ing + for", "example": "I have been waiting for 2 hours."},
+        {"pattern": "She + has been + verb + ing + since", "example": "She has been working since morning."},
+        {"pattern": "Have + you + been + verb + ing?", "example": "Have you been studying?"},
+        {"pattern": "Has + he/she + been + verb + ing?", "example": "Has he been sleeping?"},
+        {"pattern": "We + haven't been + verb + ing", "example": "We haven't been playing."},
+        {"pattern": "She + hasn't been + verb + ing", "example": "She hasn't been feeling well."},
+        {"pattern": "How long + have/has + subject + been + verb + ing?", "example": "How long have you been living here?"},
+        {"pattern": "Subject + have/has been + verb + ing + all day", "example": "They have been working all day."}
+      ],
+      "test_questions": [
+        {"question": "I _____ for you for two hours!", "options": ["wait", "am waiting", "have been waiting", "waited"], "correct": 2, "explanation": "Use Present Perfect Continuous to emphasize duration from past to present."},
+        {"question": "How long _____ you _____ here?", "options": ["do/live", "are/living", "have/been living", "did/live"], "correct": 2, "explanation": "Use Present Perfect Continuous with 'how long' to ask about duration."},
+        {"question": "She _____ all morning. She looks tired.", "options": ["works", "worked", "has been working", "is working"], "correct": 2, "explanation": "Present Perfect Continuous shows recent activity with visible results."},
+        {"question": "_____ it _____ since yesterday?", "options": ["Does/rain", "Is/raining", "Has/been raining", "Did/rain"], "correct": 2, "explanation": "Use Present Perfect Continuous for actions continuing from past to present."},
+        {"question": "They _____ for the exam for weeks.", "options": ["study", "studied", "have been studying", "are studying"], "correct": 2, "explanation": "Present Perfect Continuous emphasizes the duration of the studying."},
+        {"question": "I'm tired because I _____ all day.", "options": ["run", "ran", "have been running", "am running"], "correct": 2, "explanation": "Present Perfect Continuous shows the cause of present tiredness."},
+        {"question": "_____ you _____ long?", "options": ["Do/wait", "Are/waiting", "Have/been waiting", "Did/wait"], "correct": 2, "explanation": "Present Perfect Continuous to ask about duration of waiting."},
+        {"question": "He _____ English since he was a child.", "options": ["learns", "learned", "has been learning", "is learning"], "correct": 2, "explanation": "Present Perfect Continuous with 'since' for ongoing actions."},
+        {"question": "We _____ this problem for hours!", "options": ["discuss", "discussed", "have been discussing", "are discussing"], "correct": 2, "explanation": "Present Perfect Continuous to emphasize duration of discussion."},
+        {"question": "The phone _____ all morning. It's very annoying.", "options": ["rings", "rang", "has been ringing", "is ringing"], "correct": 2, "explanation": "Present Perfect Continuous for repeated action over time period."}
+      ]
+    },
+    "past_simple": {
+      "id": "past_simple",
+      "name": {"en": "Past Simple", "uz": "Oddiy O'tgan Zamon"},
+      "theory": {
+        "en": {
+          "description": "The Past Simple tense is used to describe completed actions in the past at a specific time.",
+          "structure": {
+            "positive": "Subject + verb + ed (or irregular past form)",
+            "negative": "Subject + did + not + base form of verb",
+            "question": "Did + subject + base form of verb?"
+          },
+          "usage": ["Completed actions in the past", "Past habits", "Sequence of past events"]
+        },
+        "uz": {
+          "description": "Oddiy o'tgan zamon o'tmishda muayyan vaqtda tugallangan harakatlarni tasvirlash uchun ishlatiladi.",
+          "structure": {
+            "positive": "Ega + fe'l + ed (yoki noto'g'ri fe'lning o'tgan shakli)",
+            "negative": "Ega + did + not + fe'lning asosiy shakli",
+            "question": "Did + ega + fe'lning asosiy shakli?"
+          },
+          "usage": ["O'tmishda tugallangan harakatlar", "O'tmish odatlar", "O'tmish voqealar ketma-ketligi"]
+        }
+      },
+      "examples": [
+        {"en": "I visited my grandmother yesterday.", "uz": "Men kecha buvimga tashrif buyurdim.", "type": "completed_action"},
+        {"en": "She didn't come to the party.", "uz": "U ziyofatga kelmadi.", "type": "negative"},
+        {"en": "Did you finish your homework?", "uz": "Siz uy ishingizni tugatdingizmi?", "type": "question"}
+      ],
+      "time_markers": [
+        {"en": "yesterday", "uz": "kecha"},
+        {"en": "last week", "uz": "o'tgan hafta"},
+        {"en": "ago", "uz": "oldin"},
+        {"en": "in 1990", "uz": "1990 yilda"},
+        {"en": "when", "uz": "qachon"},
+        {"en": "then", "uz": "keyin"}
+      ],
+      "sentence_patterns": [
+        {"pattern": "Subject + verb + ed", "example": "I worked yesterday."},
+        {"pattern": "Subject + irregular past form", "example": "She went home."},
+        {"pattern": "Subject + didn't + base verb", "example": "He didn't come."},
+        {"pattern": "Did + subject + base verb?", "example": "Did you see him?"},
+        {"pattern": "I + verb + ed + yesterday", "example": "I played football yesterday."},
+        {"pattern": "She + past form + last week", "example": "She visited Paris last week."},
+        {"pattern": "We + didn't + verb + last night", "example": "We didn't watch TV last night."},
+        {"pattern": "Did + they + verb + ago?", "example": "Did they arrive 2 hours ago?"},
+        {"pattern": "When + did + subject + verb?", "example": "When did you finish?"},
+        {"pattern": "Subject + was/were + adjective", "example": "I was happy."}
+      ],
+      "test_questions": [
+        {"question": "I _____ to the cinema last night.", "options": ["go", "went", "gone", "going"], "correct": 1, "explanation": "Use past form 'went' for completed action in the past."},
+        {"question": "_____ you see the movie yesterday?", "options": ["Do", "Did", "Have", "Are"], "correct": 1, "explanation": "Use 'Did' for Past Simple questions."},
+        {"question": "She _____ her homework last night.", "options": ["finish", "finished", "finishes", "finishing"], "correct": 1, "explanation": "Use past form 'finished' for completed past action."},
+        {"question": "We _____ football yesterday.", "options": ["don't play", "didn't play", "doesn't play", "aren't playing"], "correct": 1, "explanation": "'Didn't play' is the Past Simple negative form."},
+        {"question": "_____ they come to the party?", "options": ["Do", "Did", "Are", "Were"], "correct": 1, "explanation": "Use 'Did' for Past Simple questions."},
+        {"question": "My father _____ a new car last month.", "options": ["buy", "bought", "buys", "buying"], "correct": 1, "explanation": "'Bought' is the irregular past form of 'buy'."},
+        {"question": "I _____ very well last night.", "options": ["don't sleep", "didn't sleep", "doesn't sleep", "am not sleeping"], "correct": 1, "explanation": "'Didn't sleep' for negative Past Simple."},
+        {"question": "Where _____ you go on vacation?", "options": ["do", "did", "are", "were"], "correct": 1, "explanation": "Use 'did' in Past Simple questions with question words."},
+        {"question": "The weather _____ beautiful yesterday.", "options": ["is", "was", "are", "were"], "correct": 1, "explanation": "'Was' is the past form of 'is' for singular subjects."},
+        {"question": "They _____ at home all day yesterday.", "options": ["stay", "stayed", "stays", "staying"], "correct": 1, "explanation": "Use 'stayed' for completed past action."}
+      ]
+    },
+    "past_continuous": {
+      "id": "past_continuous",
+      "name": {"en": "Past Continuous", "uz": "Davomli O'tgan Zamon"},
+      "theory": {
+        "en": {
+          "description": "The Past Continuous tense describes actions that were in progress at a specific time in the past.",
+          "structure": {
+            "positive": "Subject + was/were + verb + ing",
+            "negative": "Subject + was/were + not + verb + ing",
+            "question": "Was/Were + subject + verb + ing?"
+          },
+          "usage": ["Actions in progress in the past", "Background actions", "Interrupted actions"]
+        },
+        "uz": {
+          "description": "Davomli o'tgan zamon o'tmishda muayyan vaqtda davom etayotgan harakatlarni tasvirlaydi.",
+          "structure": {
+            "positive": "Ega + was/were + fe'l + ing",
+            "negative": "Ega + was/were + not + fe'l + ing",
+            "question": "Was/Were + ega + fe'l + ing?"
+          },
+          "usage": ["O'tmishda davom etayotgan harakatlar", "Fon harakatlari", "To'xtatilgan harakatlar"]
+        }
+      },
+      "examples": [
+        {"en": "I was reading when you called.", "uz": "Siz qo'ng'iroq qilganingizda men kitob o'qiyotgan edim.", "type": "interrupted"},
+        {"en": "They were not listening to the teacher.", "uz": "Ular o'qituvchini tinglamayotgan edilar.", "type": "negative"},
+        {"en": "Was she working yesterday at 3 PM?", "uz": "U kecha soat 3 da ishlayotgan edimi?", "type": "question"}
+      ],
+      "time_markers": [
+        {"en": "while", "uz": "paytida"},
+        {"en": "when", "uz": "qachon"},
+        {"en": "at that time", "uz": "o'sha paytda"},
+        {"en": "all morning", "uz": "ertalabdan beri"},
+        {"en": "at 3 o'clock", "uz": "soat 3 da"}
+      ],
+      "sentence_patterns": [
+        {"pattern": "I/He/She/It + was + verb + ing", "example": "She was sleeping."},
+        {"pattern": "You/We/They + were + verb + ing", "example": "They were playing."},
+        {"pattern": "I + was + verb + ing + when", "example": "I was reading when you called."},
+        {"pattern": "They + were + verb + ing + while", "example": "They were talking while I worked."},
+        {"pattern": "Was + he/she + verb + ing?", "example": "Was she cooking dinner?"},
+        {"pattern": "Were + you/we/they + verb + ing?", "example": "Were you sleeping?"},
+        {"pattern": "I + wasn't + verb + ing", "example": "I wasn't watching TV."},
+        {"pattern": "They + weren't + verb + ing", "example": "They weren't listening."},
+        {"pattern": "What + were + you + verb + ing?", "example": "What were you doing?"},
+        {"pattern": "Subject + was/were + verb + ing + all day", "example": "He was working all day."}
+      ],
+      "test_questions": [
+        {"question": "I _____ TV when the phone rang.", "options": ["watch", "watched", "was watching", "am watching"], "correct": 2, "explanation": "Use Past Continuous for background action interrupted by another action."},
+        {"question": "_____ you sleeping at midnight?", "options": ["Was", "Were", "Did", "Do"], "correct": 1, "explanation": "Use 'Were' with 'you' in Past Continuous questions."},
+        {"question": "She _____ dinner when I arrived.", "options": ["cook", "cooked", "was cooking", "is cooking"], "correct": 2, "explanation": "Past Continuous for action in progress when another action happened."},
+        {"question": "They _____ football while it was raining.", "options": ["don't play", "didn't play", "weren't playing", "aren't playing"], "correct": 2, "explanation": "Past Continuous negative: weren't + verb-ing."},
+        {"question": "What _____ you _____ at 8 o'clock yesterday?", "options": ["do/do", "did/do", "were/doing", "are/doing"], "correct": 2, "explanation": "Past Continuous for actions at specific time in the past."},
+        {"question": "We _____ to music all evening.", "options": ["listen", "listened", "were listening", "are listening"], "correct": 2, "explanation": "Past Continuous for longer actions in the past."},
+        {"question": "_____ it _____ when you left?", "options": ["Did/rain", "Was/raining", "Does/rain", "Is/raining"], "correct": 1, "explanation": "Past Continuous to ask about ongoing action at specific time."},
+        {"question": "The children _____ in the garden yesterday afternoon.", "options": ["play", "played", "were playing", "are playing"], "correct": 2, "explanation": "Past Continuous for ongoing action at specific time."},
+        {"question": "I _____ my homework when mom called.", "options": ["do", "did", "was doing", "am doing"], "correct": 2, "explanation": "Past Continuous for interrupted action."},
+        {"question": "They _____ very loudly last night.", "options": ["talk", "talked", "were talking", "are talking"], "correct": 2, "explanation": "Past Continuous can emphasize the ongoing nature of past actions."}
+      ]
+    },
+    "past_perfect": {
+      "id": "past_perfect",
+      "name": {"en": "Past Perfect", "uz": "Tugallangan O'tgan Zamon"},
+      "theory": {
+        "en": {
+          "description": "The Past Perfect tense shows an action that was completed before another action in the past.",
+          "structure": {
+            "positive": "Subject + had + past participle",
+            "negative": "Subject + had + not + past participle",
+            "question": "Had + subject + past participle?"
+          },
+          "usage": ["Action completed before another past action", "Cause and effect in the past", "Reported speech"]
+        },
+        "uz": {
+          "description": "Tugallangan o'tgan zamon o'tmishdagi boshqa harakatdan oldin tugallangan harakatni ko'rsatadi.",
+          "structure": {
+            "positive": "Ega + had + fe'lning 3-shakli",
+            "negative": "Ega + had + not + fe'lning 3-shakli",
+            "question": "Had + ega + fe'lning 3-shakli?"
+          },
+          "usage": ["O'tmishdagi boshqa harakatdan oldin tugallangan harakat", "O'tmishdagi sabab va natija", "O'zlashtirma gap"]
+        }
+      },
+      "examples": [
+        {"en": "I had finished my work before he arrived.", "uz": "U kelishidan oldin men ishimni tugatgan edim.", "type": "sequence"},
+        {"en": "She hadn't seen the movie before.", "uz": "U ilgari bu filmni ko'rmagan edi.", "type": "negative"},
+        {"en": "Had you ever been to Paris before?", "uz": "Siz ilgari Parijda bo'lgan edingizmi?", "type": "question"}
+      ],
+      "time_markers": [
+        {"en": "before", "uz": "oldin"},
+        {"en": "after", "uz": "keyin"},
+        {"en": "already", "uz": "allaqachon"},
+        {"en": "just", "uz": "hozirgina"},
+        {"en": "never", "uz": "hech qachon"},
+        {"en": "ever", "uz": "hech qachon"},
+        {"en": "by the time", "uz": "vaqtigacha"}
+      ],
+      "sentence_patterns": [
+        {"pattern": "Subject + had + past participle", "example": "They had arrived."},
+        {"pattern": "Subject + hadn't + past participle", "example": "I hadn't seen it."},
+        {"pattern": "I + had + past participle + before", "example": "I had finished before he came."},
+        {"pattern": "She + had + already + past participle", "example": "She had already left."},
+        {"pattern": "Had + you + past participle + before?", "example": "Had you been there before?"},
+        {"pattern": "Had + he/she + ever + past participle?", "example": "Had she ever traveled abroad?"},
+        {"pattern": "We + had + never + past participle", "example": "We had never seen such beauty."},
+        {"pattern": "By the time + subject + had + past participle", "example": "By the time I arrived, they had left."},
+        {"pattern": "After + subject + had + past participle", "example": "After he had studied, he went out."},
+        {"pattern": "Subject + had + just + past participle", "example": "They had just finished dinner."}
+      ],
+      "test_questions": [
+        {"question": "By the time I arrived, the meeting _____ already _____.", "options": ["has/started", "had/started", "was/starting", "did/start"], "correct": 1, "explanation": "Use Past Perfect for action completed before another past action."},
+        {"question": "She told me she _____ the book before.", "options": ["read", "reads", "had read", "was reading"], "correct": 2, "explanation": "Use Past Perfect in reported speech for actions before the reporting."},
+        {"question": "I _____ never _____ such a beautiful sunset before that day.", "options": ["did/see", "had/seen", "have/seen", "was/seeing"], "correct": 1, "explanation": "Past Perfect with 'never' for experiences before a past point."},
+        {"question": "After he _____ his homework, he went out to play.", "options": ["finished", "had finished", "finishes", "was finishing"], "correct": 1, "explanation": "Past Perfect for action completed before another past action."},
+        {"question": "_____ you _____ there before?", "options": ["Did/go", "Had/been", "Were/going", "Have/been"], "correct": 1, "explanation": "Past Perfect to ask about experiences before a past point."},
+        {"question": "The train _____ already _____ when we reached the station.", "options": ["did/leave", "had/left", "was/leaving", "has/left"], "correct": 1, "explanation": "Past Perfect for action completed before another past action."},
+        {"question": "She was hungry because she _____ anything all day.", "options": ["didn't eat", "hadn't eaten", "doesn't eat", "wasn't eating"], "correct": 1, "explanation": "Past Perfect to show cause of past situation."},
+        {"question": "We _____ the movie before, so we didn't watch it again.", "options": ["saw", "had seen", "were seeing", "have seen"], "correct": 1, "explanation": "Past Perfect for prior experience affecting past decision."},
+        {"question": "_____ he _____ his keys before you found them?", "options": ["Did/lose", "Had/lost", "Was/losing", "Has/lost"], "correct": 1, "explanation": "Past Perfect for action before another past event."},
+        {"question": "They _____ to three countries before they turned 25.", "options": ["traveled", "had traveled", "were traveling", "have traveled"], "correct": 1, "explanation": "Past Perfect for completed actions before a past time point."}
+      ]
+    },
+    "past_perfect_continuous": {
+      "id": "past_perfect_continuous", 
+      "name": {"en": "Past Perfect Continuous", "uz": "Tugallangan Davomli O'tgan Zamon"},
+      "theory": {
+        "en": {
+          "description": "The Past Perfect Continuous tense emphasizes the duration of an action that was ongoing before another past action.",
+          "structure": {
+            "positive": "Subject + had + been + verb + ing",
+            "negative": "Subject + had + not + been + verb + ing", 
+            "question": "Had + subject + been + verb + ing?"
+          },
+          "usage": ["Duration before a past event", "Cause of past situation", "Emphasis on continuous activity"]
+        },
+        "uz": {
+          "description": "Tugallangan davomli o'tgan zamon o'tmishdagi boshqa harakatdan oldin davom etgan harakatning davomiyligini ta'kidlaydi.",
+          "structure": {
+            "positive": "Ega + had + been + fe'l + ing",
+            "negative": "Ega + had + not + been + fe'l + ing",
+            "question": "Had + ega + been + fe'l + ing?"
+          },
+          "usage": ["O'tmish voqeadan oldingi davomiylik", "O'tmish holatning sababi", "Uzluksiz faoliyatni ta'kidlash"]
+        }
+      },
+      "examples": [
+        {"en": "I had been studying for 3 hours when she called.", "uz": "U qo'ng'iroq qilganida men 3 soatdan beri dars o'qiyotgan edim.", "type": "duration"},
+        {"en": "She was tired because she had been working all day.", "uz": "U charchagan edi, chunki kun bo'yi ishlayotgan edi.", "type": "cause_effect"},
+        {"en": "Had you been waiting long before the bus came?", "uz": "Avtobus kelishidan oldin siz uzoq kutgan edingizmi?", "type": "question"}
+      ],
+      "time_markers": [
+        {"en": "for", "uz": "davomida"},
+        {"en": "since", "uz": "dan beri"},
+        {"en": "how long", "uz": "qancha vaqt"},
+        {"en": "before", "uz": "oldin"},
+        {"en": "when", "uz": "qachon"},
+        {"en": "all day", "uz": "kun bo'yi"}
+      ],
+      "sentence_patterns": [
+        {"pattern": "Subject + had been + verb + ing", "example": "I had been waiting."},
+        {"pattern": "Subject + hadn't been + verb + ing", "example": "She hadn't been feeling well."},
+        {"pattern": "I + had been + verb + ing + for", "example": "I had been studying for 3 hours."},
+        {"pattern": "She + had been + verb + ing + since", "example": "She had been working since morning."},
+        {"pattern": "Had + you + been + verb + ing?", "example": "Had you been waiting long?"},
+        {"pattern": "Had + he/she + been + verb + ing + before?", "example": "Had she been living there before?"},
+        {"pattern": "We + had been + verb + ing + all day", "example": "We had been working all day."},
+        {"pattern": "They + had been + verb + ing + when", "example": "They had been playing when it started raining."},
+        {"pattern": "How long + had + subject + been + verb + ing?", "example": "How long had you been waiting?"},
+        {"pattern": "Subject + had been + verb + ing + until", "example": "I had been sleeping until you called."}
+      ],
+      "test_questions": [
+        {"question": "She was exhausted because she _____ all night.", "options": ["worked", "was working", "had been working", "has been working"], "correct": 2, "explanation": "Use Past Perfect Continuous to show cause of past situation."},
+        {"question": "How long _____ you _____ before I arrived?", "options": ["did/wait", "were/waiting", "had/been waiting", "have/been waiting"], "correct": 2, "explanation": "Use Past Perfect Continuous to ask about duration before past event."},
+        {"question": "They _____ for two hours when the rain started.", "options": ["played", "were playing", "had been playing", "have been playing"], "correct": 2, "explanation": "Past Perfect Continuous for duration before interruption."},
+        {"question": "I was tired because I _____ all day.", "options": ["studied", "was studying", "had been studying", "have been studying"], "correct": 2, "explanation": "Past Perfect Continuous shows cause of past tiredness."},
+        {"question": "_____ she _____ for a long time before she got the job?", "options": ["Did/look", "Was/looking", "Had/been looking", "Has/been looking"], "correct": 2, "explanation": "Past Perfect Continuous for duration before past achievement."},
+        {"question": "The ground was wet because it _____ all morning.", "options": ["rained", "was raining", "had been raining", "has been raining"], "correct": 2, "explanation": "Past Perfect Continuous shows cause of past condition."},
+        {"question": "We _____ for the bus for an hour when it finally came.", "options": ["waited", "were waiting", "had been waiting", "have been waiting"], "correct": 2, "explanation": "Past Perfect Continuous for duration before past event."},
+        {"question": "He was out of breath because he _____.", "options": ["ran", "was running", "had been running", "has been running"], "correct": 2, "explanation": "Past Perfect Continuous shows cause of past condition."},
+        {"question": "_____ they _____ long before you joined them?", "options": ["Did/work", "Were/working", "Had/been working", "Have/been working"], "correct": 2, "explanation": "Past Perfect Continuous for duration before past joining."},
+        {"question": "My eyes hurt because I _____ for hours.", "options": ["read", "was reading", "had been reading", "have been reading"], "correct": 2, "explanation": "Past Perfect Continuous shows cause of past discomfort."}
+      ]
+    },
+    "future_simple": {
+      "id": "future_simple",
+      "name": {"en": "Future Simple", "uz": "Oddiy Kelasi Zamon"},
+      "theory": {
+        "en": {
+          "description": "The Future Simple tense is used to express predictions, promises, decisions made at the moment of speaking, and future facts.",
+          "structure": {
+            "positive": "Subject + will + base form of verb",
+            "negative": "Subject + will + not (won't) + base form of verb",
+            "question": "Will + subject + base form of verb?"
+          },
+          "usage": ["Predictions about the future", "Spontaneous decisions", "Promises and offers", "Future facts"]
+        },
+        "uz": {
+          "description": "Oddiy kelasi zamon bashoratlar, va'dalar, so'zlash paytida qilingan qarorlar va kelajak faktlarini ifodalash uchun ishlatiladi.",
+          "structure": {
+            "positive": "Ega + will + fe'lning asosiy shakli",
+            "negative": "Ega + will + not (won't) + fe'lning asosiy shakli",
+            "question": "Will + ega + fe'lning asosiy shakli?"
+          },
+          "usage": ["Kelajak haqida bashoratlar", "O'z-o'zidan qilingan qarorlar", "Va'dalar va takliflar", "Kelajak faktlari"]
+        }
+      },
+      "examples": [
+        {"en": "I will help you with your homework.", "uz": "Men sizga uy ishingizda yordam beraman.", "type": "promise"},
+        {"en": "It will rain tomorrow.", "uz": "Ertaga yomg'ir yog'adi.", "type": "prediction"},
+        {"en": "Will you come to the party?", "uz": "Siz ziyofatga kelasizmi?", "type": "question"}
+      ],
+      "time_markers": [
+        {"en": "tomorrow", "uz": "ertaga"},
+        {"en": "next week", "uz": "kelasi hafta"},
+        {"en": "in the future", "uz": "kelajakda"},
+        {"en": "soon", "uz": "tez orada"},
+        {"en": "later", "uz": "keyinroq"},
+        {"en": "probably", "uz": "ehtimol"}
+      ],
+      "sentence_patterns": [
+        {"pattern": "Subject + will + base verb", "example": "I will go."},
+        {"pattern": "Subject + won't + base verb", "example": "She won't come."},
+        {"pattern": "Will + subject + base verb?", "example": "Will you help me?"},
+        {"pattern": "I + will + probably + base verb", "example": "I will probably call you."},
+        {"pattern": "She + will + definitely + base verb", "example": "She will definitely succeed."},
+        {"pattern": "We + won't + base verb + tomorrow", "example": "We won't work tomorrow."},
+        {"pattern": "Will + they + base verb + next week?", "example": "Will they arrive next week?"},
+        {"pattern": "I + think + subject + will + base verb", "example": "I think it will rain."},
+        {"pattern": "Subject + will + never + base verb", "example": "He will never forget."},
+        {"pattern": "Maybe + subject + will + base verb", "example": "Maybe she will join us."}
+      ],
+      "test_questions": [
+        {"question": "I think it _____ sunny tomorrow.", "options": ["is", "was", "will be", "be"], "correct": 2, "explanation": "Use 'will be' for future predictions."},
+        {"question": "_____ you help me, please?", "options": ["Do", "Are", "Will", "Have"], "correct": 2, "explanation": "Use 'Will' for requests and offers."},
+        {"question": "She _____ come to the party tomorrow.", "options": ["will", "is", "does", "has"], "correct": 0, "explanation": "Use 'will' for future actions and decisions."},
+        {"question": "I _____ call you later.", "options": ["am", "will", "do", "have"], "correct": 1, "explanation": "'Will' for spontaneous decisions and promises."},
+        {"question": "_____ they finish the project on time?", "options": ["Do", "Are", "Will", "Have"], "correct": 2, "explanation": "Use 'Will' for future questions."},
+        {"question": "The meeting _____ start at 9 AM tomorrow.", "options": ["is", "will", "does", "has"], "correct": 1, "explanation": "Future Simple for scheduled future events."},
+        {"question": "I _____ not go to work tomorrow.", "options": ["am", "will", "do", "have"], "correct": 1, "explanation": "'Will not' (won't) for future negative."},
+        {"question": "_____ it rain this weekend?", "options": ["Does", "Is", "Will", "Has"], "correct": 2, "explanation": "'Will' for future predictions in questions."},
+        {"question": "We _____ probably arrive late.", "options": ["are", "will", "do", "have"], "correct": 1, "explanation": "'Will' with 'probably' for uncertain future predictions."},
+        {"question": "The sun _____ set at 6 PM today.", "options": ["is", "will", "does", "has"], "correct": 1, "explanation": "Future Simple for future facts and scheduled events."}
+      ]
+    },
+    "future_continuous": {
+      "id": "future_continuous",
+      "name": {"en": "Future Continuous", "uz": "Davomli Kelasi Zamon"},
+      "theory": {
+        "en": {
+          "description": "The Future Continuous tense describes actions that will be in progress at a specific time in the future.",
+          "structure": {
+            "positive": "Subject + will + be + verb + ing",
+            "negative": "Subject + will + not + be + verb + ing",
+            "question": "Will + subject + be + verb + ing?"
+          },
+          "usage": ["Actions in progress at future time", "Future plans and arrangements", "Polite inquiries about plans"]
+        },
+        "uz": {
+          "description": "Davomli kelasi zamon kelajakda muayyan vaqtda davom etayotgan harakatlarni tasvirlaydi.",
+          "structure": {
+            "positive": "Ega + will + be + fe'l + ing",
+            "negative": "Ega + will + not + be + fe'l + ing",
+            "question": "Will + ega + be + fe'l + ing?"
+          },
+          "usage": ["Kelajakda davom etayotgan harakatlar", "Kelajak rejalar va kelishuvlar", "Rejalar haqida muloyim so'rovlar"]
+        }
+      },
+      "examples": [
+        {"en": "I will be studying at 8 PM tonight.", "uz": "Men bugun kechqurun soat 8 da dars o'qiyotgan bo'laman.", "type": "specific_time"},
+        {"en": "Will you be coming to the party?", "uz": "Siz ziyofatga kelayotgan bo'lasizmi?", "type": "polite_inquiry"},
+        {"en": "She won't be working tomorrow.", "uz": "U ertaga ishlayotgan bo'lmaydi.", "type": "negative"}
+      ],
+      "time_markers": [
+        {"en": "at this time tomorrow", "uz": "ertaga shu vaqtda"},
+        {"en": "at 8 PM", "uz": "kechqurun soat 8 da"},
+        {"en": "while", "uz": "davomida"},
+        {"en": "when", "uz": "qachon"},
+        {"en": "this time next week", "uz": "kelasi hafta shu vaqtda"}
+      ],
+      "sentence_patterns": [
+        {"pattern": "Subject + will be + verb + ing", "example": "I will be working."},
+        {"pattern": "Subject + won't be + verb + ing", "example": "She won't be coming."},
+        {"pattern": "Will + subject + be + verb + ing?", "example": "Will you be studying?"},
+        {"pattern": "I + will be + verb + ing + at", "example": "I will be sleeping at 10 PM."},
+        {"pattern": "She + will be + verb + ing + tomorrow", "example": "She will be traveling tomorrow."},
+        {"pattern": "We + won't be + verb + ing + next week", "example": "We won't be working next week."},
+        {"pattern": "Will + they + be + verb + ing + while?", "example": "Will they be playing while we work?"},
+        {"pattern": "At this time tomorrow + subject + will be + verb + ing", "example": "At this time tomorrow I will be flying."},
+        {"pattern": "This time next year + subject + will be + verb + ing", "example": "This time next year we will be living abroad."},
+        {"pattern": "When + subject + arrive, + subject + will be + verb + ing", "example": "When you arrive, I will be cooking."}
+      ],
+      "test_questions": [
+        {"question": "At 10 AM tomorrow, I _____ in a meeting.", "options": ["am", "will", "will be", "will being"], "correct": 2, "explanation": "Use Future Continuous for actions in progress at specific future time."},
+        {"question": "_____ you _____ here next month?", "options": ["Will/be working", "Are/working", "Do/work", "Will/work"], "correct": 0, "explanation": "Future Continuous is used for future arrangements and plans."},
+        {"question": "This time tomorrow, we _____ on the beach.", "options": ["are", "will", "will be lying", "will lie"], "correct": 2, "explanation": "Future Continuous for actions at specific future time."},
+        {"question": "_____ she _____ dinner when we arrive?", "options": ["Is/cooking", "Will/be cooking", "Will/cook", "Does/cook"], "correct": 1, "explanation": "Future Continuous for ongoing action at future time."},
+        {"question": "I _____ my homework at 8 PM tonight.", "options": ["do", "will do", "will be doing", "am doing"], "correct": 2, "explanation": "Future Continuous for action in progress at specific time."},
+        {"question": "They _____ to Paris next week.", "options": ["travel", "will travel", "will be traveling", "are traveling"], "correct": 2, "explanation": "Future Continuous for planned future actions."},
+        {"question": "_____ you _____ at home tomorrow evening?", "options": ["Are/staying", "Will/be staying", "Will/stay", "Do/stay"], "correct": 1, "explanation": "Future Continuous for future arrangements."},
+        {"question": "At this time next year, I _____ in university.", "options": ["study", "will study", "will be studying", "am studying"], "correct": 2, "explanation": "Future Continuous for ongoing future action."},
+        {"question": "The workers _____ the road all day tomorrow.", "options": ["repair", "will repair", "will be repairing", "are repairing"], "correct": 2, "explanation": "Future Continuous for ongoing future activity."},
+        {"question": "_____ the children _____ when we get home?", "options": ["Are/sleeping", "Will/be sleeping", "Will/sleep", "Do/sleep"], "correct": 1, "explanation": "Future Continuous for action in progress at future time."}
+      ]
+    },
+    "future_perfect": {
+      "id": "future_perfect",
+      "name": {"en": "Future Perfect", "uz": "Tugallangan Kelasi Zamon"},
+      "theory": {
+        "en": {
+          "description": "The Future Perfect tense describes an action that will be completed before a specific time in the future.",
+          "structure": {
+            "positive": "Subject + will + have + past participle",
+            "negative": "Subject + will + not + have + past participle",
+            "question": "Will + subject + have + past participle?"
+          },
+          "usage": ["Actions completed before future time", "Future achievements", "Predictions about completion"]
+        },
+        "uz": {
+          "description": "Tugallangan kelasi zamon kelajakda muayyan vaqtdan oldin tugallanuvchi harakatni tasvirlaydi.",
+          "structure": {
+            "positive": "Ega + will + have + fe'lning 3-shakli",
+            "negative": "Ega + will + not + have + fe'lning 3-shakli",
+            "question": "Will + ega + have + fe'lning 3-shakli?"
+          },
+          "usage": ["Kelajak vaqtdan oldin tugallanuvchi harakatlar", "Kelajak yutuqlar", "Tugallanish haqida bashorat"]
+        }
+      },
+      "examples": [
+        {"en": "I will have finished my project by Friday.", "uz": "Men juma kunigacha loyihamni tugatgan bo'laman.", "type": "deadline"},
+        {"en": "She won't have arrived yet.", "uz": "U hali kelgan bo'lmaydi.", "type": "negative"},
+        {"en": "Will you have completed the course by then?", "uz": "O'sha vaqtgacha siz kursni tugatgan bo'lasizmi?", "type": "question"}
+      ],
+      "time_markers": [
+        {"en": "by", "uz": "-gacha"},
+        {"en": "by then", "uz": "o'sha vaqtgacha"},
+        {"en": "by the time", "uz": "vaqtigacha"},
+        {"en": "before", "uz": "oldin"},
+        {"en": "until", "uz": "gacha"}
+      ],
+      "sentence_patterns": [
+        {"pattern": "Subject + will have + past participle", "example": "I will have graduated."},
+        {"pattern": "Subject + won't have + past participle", "example": "They won't have left yet."},
+        {"pattern": "Will + subject + have + past participle?", "example": "Will you have finished?"},
+        {"pattern": "By + time + subject + will have + past participle", "example": "By Friday I will have completed it."},
+        {"pattern": "Subject + will have + already + past participle", "example": "She will have already arrived."},
+        {"pattern": "Will + subject + have + past participle + by then?", "example": "Will they have decided by then?"},
+        {"pattern": "By the time + subject + will have + past participle", "example": "By the time you return, I will have left."},
+        {"pattern": "Subject + will have + past participle + before", "example": "We will have eaten before you come."},
+        {"pattern": "Until + time + subject + won't have + past participle", "example": "Until Monday I won't have finished."},
+        {"pattern": "In + time period + subject + will have + past participle", "example": "In 2 years I will have saved enough money."}
+      ],
+      "test_questions": [
+        {"question": "By next year, I _____ from university.", "options": ["graduate", "will graduate", "will have graduated", "graduated"], "correct": 2, "explanation": "Use Future Perfect for actions completed before a future time."},
+        {"question": "_____ she _____ the book by tomorrow?", "options": ["Will/read", "Will/have read", "Does/read", "Has/read"], "correct": 1, "explanation": "Future Perfect is used with 'by' + time expression."},
+        {"question": "By the time you arrive, we _____ dinner.", "options": ["finish", "will finish", "will have finished", "finished"], "correct": 2, "explanation": "Future Perfect for completion before future event."},
+        {"question": "_____ they _____ the project by Friday?", "options": ["Will/complete", "Will/have completed", "Do/complete", "Have/completed"], "correct": 1, "explanation": "Future Perfect for completion before deadline."},
+        {"question": "I _____ all my exams by June.", "options": ["finish", "will finish", "will have finished", "finished"], "correct": 2, "explanation": "Future Perfect with 'by' for completion before time."},
+        {"question": "By 2025, scientists _____ a cure for the disease.", "options": ["find", "will find", "will have found", "found"], "correct": 2, "explanation": "Future Perfect for predicted completion by future date."},
+        {"question": "_____ you _____ your homework by 8 PM?", "options": ["Will/do", "Will/have done", "Do/do", "Have/done"], "correct": 1, "explanation": "Future Perfect for completion before specific time."},
+        {"question": "She _____ the letter by the time he calls.", "options": ["writes", "will write", "will have written", "wrote"], "correct": 2, "explanation": "Future Perfect for action completed before future event."},
+        {"question": "By tomorrow morning, the snow _____.", "options": ["stops", "will stop", "will have stopped", "stopped"], "correct": 2, "explanation": "Future Perfect for predicted completion by future time."},
+        {"question": "_____ the workers _____ the building by December?", "options": ["Will/finish", "Will/have finished", "Do/finish", "Have/finished"], "correct": 1, "explanation": "Future Perfect for completion before future deadline."}
+      ]
+    },
+    "future_perfect_continuous": {
+      "id": "future_perfect_continuous",
+      "name": {"en": "Future Perfect Continuous", "uz": "Tugallangan Davomli Kelasi Zamon"},
+      "theory": {
+        "en": {
+          "description": "The Future Perfect Continuous tense emphasizes the duration of an action that will continue up to a point in the future.",
+          "structure": {
+            "positive": "Subject + will + have + been + verb + ing",
+            "negative": "Subject + will + not + have + been + verb + ing",
+            "question": "Will + subject + have + been + verb + ing?"
+          },
+          "usage": ["Duration up to future point", "Emphasis on continuous activity", "Future cause and effect"]
+        },
+        "uz": {
+          "description": "Tugallangan davomli kelasi zamon kelajakdagi nuqtagacha davom etuvchi harakatning davomiyligini ta'kidlaydi.",
+          "structure": {
+            "positive": "Ega + will + have + been + fe'l + ing",
+            "negative": "Ega + will + not + have + been + fe'l + ing",
+            "question": "Will + ega + have + been + fe'l + ing?"
+          },
+          "usage": ["Kelajak nuqtagacha davomiylik", "Uzluksiz faoliyatni ta'kidlash", "Kelajak sabab va natija"]
+        }
+      },
+      "examples": [
+        {"en": "By June, I will have been working here for 5 years.", "uz": "Iyun oyigacha men bu yerda 5 yil ishlayotgan bo'laman.", "type": "duration"},
+        {"en": "She will have been studying for 10 hours by tonight.", "uz": "Bugun kechgacha u 10 soat dars o'qiyotgan bo'ladi.", "type": "continuous"},
+        {"en": "Will you have been living here long by then?", "uz": "O'sha vaqtgacha siz bu yerda uzoq yashayotgan bo'lasizmi?", "type": "question"}
+      ],
+      "time_markers": [
+        {"en": "by", "uz": "-gacha"},
+        {"en": "for", "uz": "davomida"},
+        {"en": "by the time", "uz": "vaqtigacha"},
+        {"en": "by then", "uz": "o'sha vaqtgacha"},
+        {"en": "how long", "uz": "qancha vaqt"}
+      ],
+      "sentence_patterns": [
+        {"pattern": "Subject + will have been + verb + ing", "example": "I will have been waiting."},
+        {"pattern": "Subject + won't have been + verb + ing", "example": "They won't have been playing long."},
+        {"pattern": "Will + subject + have been + verb + ing?", "example": "Will you have been working here long?"},
+        {"pattern": "By + time + subject + will have been + verb + ing + for", "example": "By June I will have been studying for 2 years."},
+        {"pattern": "Subject + will have been + verb + ing + since", "example": "She will have been living here since 2020."},
+        {"pattern": "How long + will + subject + have been + verb + ing?", "example": "How long will you have been waiting?"},
+        {"pattern": "By the time + subject + will have been + verb + ing", "example": "By the time you return, I will have been cooking."},
+        {"pattern": "Subject + will have been + verb + ing + all day", "example": "We will have been working all day."},
+        {"pattern": "In + time + subject + will have been + verb + ing + for", "example": "In December I will have been learning for 3 years."},
+        {"pattern": "By then + subject + will have been + verb + ing + for", "example": "By then they will have been traveling for 6 months."}
+      ],
+      "test_questions": [
+        {"question": "By 2025, she _____ English for 10 years.", "options": ["studies", "will study", "will have been studying", "studied"], "correct": 2, "explanation": "Use Future Perfect Continuous for duration up to a future point."},
+        {"question": "How long _____ you _____ here by next month?", "options": ["will/work", "will/have been working", "do/work", "have/worked"], "correct": 1, "explanation": "Future Perfect Continuous is used to ask about duration up to future time."},
+        {"question": "By the time I graduate, I _____ for 4 years.", "options": ["study", "will study", "will have been studying", "studied"], "correct": 2, "explanation": "Future Perfect Continuous for duration up to future event."},
+        {"question": "_____ they _____ long when we arrive?", "options": ["Will/wait", "Will/have been waiting", "Do/wait", "Have/waited"], "correct": 1, "explanation": "Future Perfect Continuous for duration before future event."},
+        {"question": "By next week, we _____ on this project for two months.", "options": ["work", "will work", "will have been working", "worked"], "correct": 2, "explanation": "Future Perfect Continuous for duration up to future time."},
+        {"question": "She _____ tired because she _____ all day.", "options": ["will be/will have been working", "is/works", "was/worked", "will be/works"], "correct": 0, "explanation": "Future Perfect Continuous shows future cause and effect."},
+        {"question": "_____ you _____ here for a year by December?", "options": ["Will/live", "Will/have been living", "Do/live", "Have/lived"], "correct": 1, "explanation": "Future Perfect Continuous for duration up to future date."},
+        {"question": "By the end of this year, I _____ Spanish for 3 years.", "options": ["learn", "will learn", "will have been learning", "learned"], "correct": 2, "explanation": "Future Perfect Continuous for ongoing duration up to future point."},
+        {"question": "_____ the workers _____ for 8 hours by 5 PM?", "options": ["Will/work", "Will/have been working", "Do/work", "Have/worked"], "correct": 1, "explanation": "Future Perfect Continuous for duration up to specific time."},
+        {"question": "By tomorrow, it _____ for three days straight.", "options": ["rains", "will rain", "will have been raining", "rained"], "correct": 2, "explanation": "Future Perfect Continuous for continuous duration up to future time."}
+      ]
+    }
+  }
+}

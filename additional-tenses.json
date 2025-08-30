@@ -1,0 +1,233 @@
+{
+  "additional_tenses": {
+    "past_perfect": {
+      "id": "past_perfect",
+      "name": {"en": "Past Perfect", "uz": "Tugallangan O'tgan Zamon"},
+      "theory": {
+        "en": {
+          "description": "The Past Perfect tense shows an action that was completed before another action in the past.",
+          "structure": {
+            "positive": "Subject + had + past participle",
+            "negative": "Subject + had + not + past participle",
+            "question": "Had + subject + past participle?"
+          },
+          "usage": ["Action completed before another past action", "Cause and effect in the past", "Reported speech"]
+        },
+        "uz": {
+          "description": "Tugallangan o'tgan zamon o'tmishdagi boshqa harakatdan oldin tugallangan harakatni ko'rsatadi.",
+          "structure": {
+            "positive": "Ega + had + fe'lning 3-shakli",
+            "negative": "Ega + had + not + fe'lning 3-shakli",
+            "question": "Had + ega + fe'lning 3-shakli?"
+          },
+          "usage": ["O'tmishdagi boshqa harakatdan oldin tugallangan harakat", "O'tmishdagi sabab va natija", "O'zlashtirma gap"]
+        }
+      },
+      "examples": [
+        {"en": "I had finished my work before he arrived.", "uz": "U kelishidan oldin men ishimni tugatgan edim.", "type": "sequence"},
+        {"en": "She hadn't seen the movie before.", "uz": "U ilgari bu filmni ko'rmagan edi.", "type": "negative"},
+        {"en": "Had you ever been to Paris before?", "uz": "Siz ilgari Parijda bo'lgan edingizmi?", "type": "question"}
+      ],
+      "time_markers": ["before", "after", "already", "just", "never", "ever", "by the time"],
+      "sentence_patterns": [
+        {"pattern": "Subject + had + past participle", "example": "They had arrived."},
+        {"pattern": "Subject + hadn't + past participle", "example": "I hadn't seen it."}
+      ],
+      "test_questions": [
+        {"question": "By the time I arrived, the meeting _____ already _____.", "options": ["has/started", "had/started", "was/starting", "did/start"], "correct": 1, "explanation": "Use Past Perfect for action completed before another past action."},
+        {"question": "She told me she _____ the book before.", "options": ["read", "reads", "had read", "was reading"], "correct": 2, "explanation": "Use Past Perfect in reported speech for actions before the reporting."}
+      ]
+    },
+    "past_perfect_continuous": {
+      "id": "past_perfect_continuous", 
+      "name": {"en": "Past Perfect Continuous", "uz": "Tugallangan Davomli O'tgan Zamon"},
+      "theory": {
+        "en": {
+          "description": "The Past Perfect Continuous tense emphasizes the duration of an action that was ongoing before another past action.",
+          "structure": {
+            "positive": "Subject + had + been + verb + ing",
+            "negative": "Subject + had + not + been + verb + ing", 
+            "question": "Had + subject + been + verb + ing?"
+          },
+          "usage": ["Duration before a past event", "Cause of past situation", "Emphasis on continuous activity"]
+        },
+        "uz": {
+          "description": "Tugallangan davomli o'tgan zamon o'tmishdagi boshqa harakatdan oldin davom etgan harakatning davomiyligini ta'kidlaydi.",
+          "structure": {
+            "positive": "Ega + had + been + fe'l + ing",
+            "negative": "Ega + had + not + been + fe'l + ing",
+            "question": "Had + ega + been + fe'l + ing?"
+          },
+          "usage": ["O'tmish voqeadan oldingi davomiylik", "O'tmish holatning sababi", "Uzluksiz faoliyatni ta'kidlash"]
+        }
+      },
+      "examples": [
+        {"en": "I had been studying for 3 hours when she called.", "uz": "U qo'ng'iroq qilganida men 3 soatdan beri dars o'qiyotgan edim.", "type": "duration"},
+        {"en": "She was tired because she had been working all day.", "uz": "U charchagan edi, chunki kun bo'yi ishlayotgan edi.", "type": "cause_effect"},
+        {"en": "Had you been waiting long before the bus came?", "uz": "Avtobus kelishidan oldin siz uzoq kutgan edingizmi?", "type": "question"}
+      ],
+      "time_markers": ["for", "since", "how long", "before", "when", "all day"],
+      "sentence_patterns": [
+        {"pattern": "Subject + had been + verb + ing", "example": "I had been waiting."},
+        {"pattern": "Subject + hadn't been + verb + ing", "example": "She hadn't been feeling well."}
+      ],
+      "test_questions": [
+        {"question": "She was exhausted because she _____ all night.", "options": ["worked", "was working", "had been working", "has been working"], "correct": 2, "explanation": "Use Past Perfect Continuous to show cause of past situation."},
+        {"question": "How long _____ you _____ before I arrived?", "options": ["did/wait", "were/waiting", "had/been waiting", "have/been waiting"], "correct": 2, "explanation": "Use Past Perfect Continuous to ask about duration before past event."}
+      ]
+    },
+    "future_simple": {
+      "id": "future_simple",
+      "name": {"en": "Future Simple", "uz": "Oddiy Kelasi Zamon"},
+      "theory": {
+        "en": {
+          "description": "The Future Simple tense is used to express predictions, promises, decisions made at the moment of speaking, and future facts.",
+          "structure": {
+            "positive": "Subject + will + base form of verb",
+            "negative": "Subject + will + not (won't) + base form of verb",
+            "question": "Will + subject + base form of verb?"
+          },
+          "usage": ["Predictions about the future", "Spontaneous decisions", "Promises and offers", "Future facts"]
+        },
+        "uz": {
+          "description": "Oddiy kelasi zamon bashoratlar, va'dalar, so'zlash paytida qilingan qarorlar va kelajak faktlarini ifodalash uchun ishlatiladi.",
+          "structure": {
+            "positive": "Ega + will + fe'lning asosiy shakli",
+            "negative": "Ega + will + not (won't) + fe'lning asosiy shakli",
+            "question": "Will + ega + fe'lning asosiy shakli?"
+          },
+          "usage": ["Kelajak haqida bashoratlar", "O'z-o'zidan qilingan qarorlar", "Va'dalar va takliflar", "Kelajak faktlari"]
+        }
+      },
+      "examples": [
+        {"en": "I will help you with your homework.", "uz": "Men sizga uy ishingizda yordam beraman.", "type": "promise"},
+        {"en": "It will rain tomorrow.", "uz": "Ertaga yomg'ir yog'adi.", "type": "prediction"},
+        {"en": "Will you come to the party?", "uz": "Siz ziyofatga kelasizmi?", "type": "question"},
+        {"en": "She won't be late.", "uz": "U kechikmaydi.", "type": "negative"}
+      ],
+      "time_markers": ["tomorrow", "next week", "in the future", "soon", "later", "probably"],
+      "sentence_patterns": [
+        {"pattern": "Subject + will + base verb", "example": "I will go."},
+        {"pattern": "Subject + won't + base verb", "example": "She won't come."}
+      ],
+      "test_questions": [
+        {"question": "I think it _____ sunny tomorrow.", "options": ["is", "was", "will be", "be"], "correct": 2, "explanation": "Use 'will be' for future predictions."},
+        {"question": "_____ you help me, please?", "options": ["Do", "Are", "Will", "Have"], "correct": 2, "explanation": "Use 'Will' for requests and offers."}
+      ]
+    },
+    "future_continuous": {
+      "id": "future_continuous",
+      "name": {"en": "Future Continuous", "uz": "Davomli Kelasi Zamon"},
+      "theory": {
+        "en": {
+          "description": "The Future Continuous tense describes actions that will be in progress at a specific time in the future.",
+          "structure": {
+            "positive": "Subject + will + be + verb + ing",
+            "negative": "Subject + will + not + be + verb + ing",
+            "question": "Will + subject + be + verb + ing?"
+          },
+          "usage": ["Actions in progress at future time", "Future plans and arrangements", "Polite inquiries about plans"]
+        },
+        "uz": {
+          "description": "Davomli kelasi zamon kelajakda muayyan vaqtda davom etayotgan harakatlarni tasvirlaydi.",
+          "structure": {
+            "positive": "Ega + will + be + fe'l + ing",
+            "negative": "Ega + will + not + be + fe'l + ing",
+            "question": "Will + ega + be + fe'l + ing?"
+          },
+          "usage": ["Kelajakda davom etayotgan harakatlar", "Kelajak rejalar va kelishuvlar", "Rejalar haqida muloyim so'rovlar"]
+        }
+      },
+      "examples": [
+        {"en": "I will be studying at 8 PM tonight.", "uz": "Men bugun kechqurun soat 8 da dars o'qiyotgan bo'laman.", "type": "specific_time"},
+        {"en": "Will you be coming to the party?", "uz": "Siz ziyofatga kelayotgan bo'lasizmi?", "type": "polite_inquiry"},
+        {"en": "She won't be working tomorrow.", "uz": "U ertaga ishlayotgan bo'lmaydi.", "type": "negative"}
+      ],
+      "time_markers": ["at this time tomorrow", "at 8 PM", "while", "when", "this time next week"],
+      "sentence_patterns": [
+        {"pattern": "Subject + will be + verb + ing", "example": "I will be working."},
+        {"pattern": "Subject + won't be + verb + ing", "example": "She won't be coming."}
+      ],
+      "test_questions": [
+        {"question": "At 10 AM tomorrow, I _____ in a meeting.", "options": ["am", "will", "will be", "will being"], "correct": 2, "explanation": "Use Future Continuous for actions in progress at specific future time."},
+        {"question": "_____ you _____ here next month?", "options": ["Will/be working", "Are/working", "Do/work", "Will/work"], "correct": 0, "explanation": "Future Continuous is used for future arrangements and plans."}
+      ]
+    },
+    "future_perfect": {
+      "id": "future_perfect",
+      "name": {"en": "Future Perfect", "uz": "Tugallangan Kelasi Zamon"},
+      "theory": {
+        "en": {
+          "description": "The Future Perfect tense describes an action that will be completed before a specific time in the future.",
+          "structure": {
+            "positive": "Subject + will + have + past participle",
+            "negative": "Subject + will + not + have + past participle",
+            "question": "Will + subject + have + past participle?"
+          },
+          "usage": ["Actions completed before future time", "Future achievements", "Predictions about completion"]
+        },
+        "uz": {
+          "description": "Tugallangan kelasi zamon kelajakda muayyan vaqtdan oldin tugallanuvchi harakatni tasvirlaydi.",
+          "structure": {
+            "positive": "Ega + will + have + fe'lning 3-shakli",
+            "negative": "Ega + will + not + have + fe'lning 3-shakli",
+            "question": "Will + ega + have + fe'lning 3-shakli?"
+          },
+          "usage": ["Kelajak vaqtdan oldin tugallanuvchi harakatlar", "Kelajak yutuqlar", "Tugallanish haqida bashorat"]
+        }
+      },
+      "examples": [
+        {"en": "I will have finished my project by Friday.", "uz": "Men juma kunigacha loyihamni tugatgan bo'laman.", "type": "deadline"},
+        {"en": "She won't have arrived yet.", "uz": "U hali kelgan bo'lmaydi.", "type": "negative"},
+        {"en": "Will you have completed the course by then?", "uz": "O'sha vaqtgacha siz kursni tugatgan bo'lasizmi?", "type": "question"}
+      ],
+      "time_markers": ["by", "by then", "by the time", "before", "until"],
+      "sentence_patterns": [
+        {"pattern": "Subject + will have + past participle", "example": "I will have graduated."},
+        {"pattern": "Subject + won't have + past participle", "example": "They won't have left yet."}
+      ],
+      "test_questions": [
+        {"question": "By next year, I _____ from university.", "options": ["graduate", "will graduate", "will have graduated", "graduated"], "correct": 2, "explanation": "Use Future Perfect for actions completed before a future time."},
+        {"question": "_____ she _____ the book by tomorrow?", "options": ["Will/read", "Will/have read", "Does/read", "Has/read"], "correct": 1, "explanation": "Future Perfect is used with 'by' + time expression."}
+      ]
+    },
+    "future_perfect_continuous": {
+      "id": "future_perfect_continuous",
+      "name": {"en": "Future Perfect Continuous", "uz": "Tugallangan Davomli Kelasi Zamon"},
+      "theory": {
+        "en": {
+          "description": "The Future Perfect Continuous tense emphasizes the duration of an action that will continue up to a point in the future.",
+          "structure": {
+            "positive": "Subject + will + have + been + verb + ing",
+            "negative": "Subject + will + not + have + been + verb + ing",
+            "question": "Will + subject + have + been + verb + ing?"
+          },
+          "usage": ["Duration up to future point", "Emphasis on continuous activity", "Future cause and effect"]
+        },
+        "uz": {
+          "description": "Tugallangan davomli kelasi zamon kelajakdagi nuqtagacha davom etuvchi harakatning davomiyligini ta'kidlaydi.",
+          "structure": {
+            "positive": "Ega + will + have + been + fe'l + ing",
+            "negative": "Ega + will + not + have + been + fe'l + ing",
+            "question": "Will + ega + have + been + fe'l + ing?"
+          },
+          "usage": ["Kelajak nuqtagacha davomiylik", "Uzluksiz faoliyatni ta'kidlash", "Kelajak sabab va natija"]
+        }
+      },
+      "examples": [
+        {"en": "By June, I will have been working here for 5 years.", "uz": "Iyun oyigacha men bu yerda 5 yil ishlayotgan bo'laman.", "type": "duration"},
+        {"en": "She will have been studying for 10 hours by tonight.", "uz": "Bugun kechgacha u 10 soat dars o'qiyotgan bo'ladi.", "type": "continuous"},
+        {"en": "Will you have been living here long by then?", "uz": "O'sha vaqtgacha siz bu yerda uzoq yashayotgan bo'lasizmi?", "type": "question"}
+      ],
+      "time_markers": ["by", "for", "by the time", "by then", "how long"],
+      "sentence_patterns": [
+        {"pattern": "Subject + will have been + verb + ing", "example": "I will have been waiting."},
+        {"pattern": "Subject + won't have been + verb + ing", "example": "They won't have been playing long."}
+      ],
+      "test_questions": [
+        {"question": "By 2025, she _____ English for 10 years.", "options": ["studies", "will study", "will have been studying", "studied"], "correct": 2, "explanation": "Use Future Perfect Continuous for duration up to a future point."},
+        {"question": "How long _____ you _____ here by next month?", "options": ["will/work", "will/have been working", "do/work", "have/worked"], "correct": 1, "explanation": "Future Perfect Continuous is used to ask about duration up to future time."}
+      ]
+    }
+  }
+}

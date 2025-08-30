@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Tenses Master - Interactive Learning Platform</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-container">
+                <a href="#" class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>English Tenses Master</span>
+                </a>
+                
+                <div class="header-controls">
+                    <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    
+                    <button class="back-to-landing" onclick="window.location.href='landing.html'" title="Back to Landing Page">
+                        <i class="fas fa-home"></i>
+                    </button>
+                    
+                    <div class="language-toggle">
+                        <button class="active" data-lang="en">EN</button>
+                        <button data-lang="uz">UZ</button>
+                    </div>
+                    
+                    <button class="theme-toggle" onclick="toggleTheme()">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Sidebar -->
+            <aside class="sidebar" id="mobileSidebar">
+                <div class="sidebar-overlay" onclick="toggleMobileMenu()"></div>
+                <div class="sidebar-content">
+                <div class="sidebar-header">
+                    <h2 class="sidebar-title">Tense Navigator</h2>
+                    <p class="sidebar-subtitle">Choose a tense to explore</p>
+                    <button class="reset-progress-btn" onclick="clearAllProgress()" title="Clear all progress (Ctrl+Shift+R)">
+                        <i class="fas fa-refresh"></i> Reset Progress
+                    </button>
+                </div>
+                
+                <div class="tense-groups">
+                    <!-- Present Tenses -->
+                    <div class="tense-group">
+                        <div class="tense-group-header">
+                            <i class="fas fa-clock"></i>
+                            <span>Present Tenses</span>
+                        </div>
+                        <div class="tense-list">
+                            <div class="tense-item active" data-tense="present_simple">
+                                <span>Present Simple</span>
+                                <div class="tense-progress">0</div>
+                            </div>
+                            <div class="tense-item" data-tense="present_continuous">
+                                <span>Present Continuous</span>
+                                <div class="tense-progress">0</div>
+                            </div>
+                            <div class="tense-item" data-tense="present_perfect">
+                                <span>Present Perfect</span>
+                                <div class="tense-progress">0</div>
+                            </div>
+                            <div class="tense-item" data-tense="present_perfect_continuous">
+                                <span>Present Perfect Continuous</span>
+                                <div class="tense-progress">0</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Past Tenses -->
+                    <div class="tense-group">
+                        <div class="tense-group-header">
+                            <i class="fas fa-history"></i>
+                            <span>Past Tenses</span>
+                        </div>
+                        <div class="tense-list">
+                            <div class="tense-item" data-tense="past_simple">
+                                <span>Past Simple</span>
+                                <div class="tense-progress">0</div>
+                            </div>
+                            <div class="tense-item" data-tense="past_continuous">
+                                <span>Past Continuous</span>
+                                <div class="tense-progress">0</div>
+                            </div>
+                            <div class="tense-item" data-tense="past_perfect">
+                                <span>Past Perfect</span>
+                                <div class="tense-progress">0</div>
+                            </div>
+                            <div class="tense-item" data-tense="past_perfect_continuous">
+                                <span>Past Perfect Continuous</span>
+                                <div class="tense-progress">0</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Future Tenses -->
+                    <div class="tense-group">
+                        <div class="tense-group-header">
+                            <i class="fas fa-arrow-right"></i>
+                            <span>Future Tenses</span>
+                        </div>
+                        <div class="tense-list">
+                            <div class="tense-item" data-tense="future_simple">
+                                <span>Future Simple</span>
+                                <div class="tense-progress">0</div>
+                            </div>
+                            <div class="tense-item" data-tense="future_continuous">
+                                <span>Future Continuous</span>
+                                <div class="tense-progress">0</div>
+                            </div>
+                            <div class="tense-item" data-tense="future_perfect">
+                                <span>Future Perfect</span>
+                                <div class="tense-progress">0</div>
+                            </div>
+                            <div class="tense-item" data-tense="future_perfect_continuous">
+                                <span>Future Perfect Continuous</span>
+                                <div class="tense-progress">0</div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Content Area -->
+            <div class="content-area">
+                <!-- Content Header -->
+                <div class="content-header">
+                    <h1 class="content-title" id="tenseTitle">Present Simple</h1>
+                    <p class="content-subtitle" id="tenseSubtitle">Learn the most fundamental English tense</p>
+                </div>
+
+                <!-- Tab Navigation -->
+                <div class="tab-navigation">
+                    <button class="tab-button active" data-tab="theory">
+                        <i class="fas fa-book"></i>
+                        <span>Theory</span>
+                    </button>
+                    <button class="tab-button" data-tab="examples">
+                        <i class="fas fa-lightbulb"></i>
+                        <span>Examples</span>
+                    </button>
+                    <button class="tab-button" data-tab="generator">
+                        <i class="fas fa-magic"></i>
+                        <span>Generator</span>
+                    </button>
+                    <button class="tab-button" data-tab="test">
+                        <i class="fas fa-quiz"></i>
+                        <span>Test</span>
+                    </button>
+                    <button class="tab-button" data-tab="comparison">
+                        <i class="fas fa-balance-scale"></i>
+                        <span>Compare</span>
+                    </button>
+                </div>
+
+                <!-- Tab Contents -->
+                <div id="theoryTab" class="tab-content active">
+                    <div class="theory-section" id="theoryContent">
+                        <div class="theory-card">
+                            <h3><i class="fas fa-info-circle"></i> Description</h3>
+                            <p id="theoryDescription">Loading theory content...</p>
+                        </div>
+                        
+                        <div class="theory-card">
+                            <h3><i class="fas fa-cogs"></i> Structure</h3>
+                            <div class="structure-grid" id="structureContent">
+                                <!-- Structure content will be loaded here -->
+                            </div>
+                        </div>
+                        
+                        <div class="theory-card">
+                            <h3><i class="fas fa-list"></i> Usage</h3>
+                            <ul id="usageContent">
+                                <!-- Usage content will be loaded here -->
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="examplesTab" class="tab-content">
+                    <div class="examples-grid" id="examplesContent">
+                        <!-- Examples will be dynamically loaded here -->
+                    </div>
+                </div>
+
+                <div id="generatorTab" class="tab-content">
+                    <div class="generator-container">
+                        <h3 class="mb-3">Sentence Generator</h3>
+                        <p class="text-muted mb-3">Generate random sentences to practice this tense</p>
+                        
+                        <button class="generate-button" onclick="generateSentence()">
+                            <i class="fas fa-dice"></i>
+                            <span>Generate New Sentence</span>
+                        </button>
+                        
+                        <div class="generated-sentence" id="generatedSentence">
+                            <!-- Generated content will appear here -->
+                        </div>
+                    </div>
+                </div>
+
+                <div id="testTab" class="tab-content">
+                    <div class="test-container" id="testContainer">
+                        <!-- Test content will be dynamically loaded here -->
+                    </div>
+                </div>
+
+                <div id="comparisonTab" class="tab-content">
+                    <div class="comparison-grid" id="comparisonContent">
+                        <!-- Comparison content will be dynamically loaded here -->
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

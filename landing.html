@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>English Tenses Master - Welcome</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="landing-styles.css">
+</head>
+<body>
+    <div class="landing-container">
+        <!-- Background Animation -->
+        <div class="background-animation">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+                <div class="shape shape-5"></div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="landing-nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>English Tenses Master</span>
+                </div>
+                <div class="nav-controls">
+                    <div class="language-toggle">
+                        <button class="active" data-lang="en">EN</button>
+                        <button data-lang="uz">UZ</button>
+                    </div>
+                    <button class="theme-toggle" onclick="toggleTheme()">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="landing-main">
+            <!-- Hero Section -->
+            <section class="hero-section">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title" data-en="Master English Tenses" data-uz="Ingliz Tili Zamonlarini O'rganing">
+                            Master English Tenses
+                        </h1>
+                        <p class="hero-subtitle" data-en="Interactive learning platform for all 12 English tenses with tests, examples, and practice exercises" data-uz="12 ta ingliz tili zamonini o'rganish uchun interaktiv platforma - testlar, misollar va mashqlar bilan">
+                            Interactive learning platform for all 12 English tenses with tests, examples, and practice exercises
+                        </p>
+                        
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">12</div>
+                                <div class="stat-label" data-en="Tenses" data-uz="Zamon">Tenses</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">120+</div>
+                                <div class="stat-label" data-en="Questions" data-uz="Savol">Questions</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">36</div>
+                                <div class="stat-label" data-en="Examples" data-uz="Misol">Examples</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">120</div>
+                                <div class="stat-label" data-en="Patterns" data-uz="Namuna">Patterns</div>
+                            </div>
+                        </div>
+
+                        <div class="hero-actions">
+                            <button class="primary-btn" onclick="showLoginModal()">
+                                <i class="fas fa-play"></i>
+                                <span data-en="Start Learning" data-uz="O'rganishni Boshlash">Start Learning</span>
+                            </button>
+                            <button class="secondary-btn" onclick="showGuestModal()">
+                                <i class="fas fa-eye"></i>
+                                <span data-en="Try as Guest" data-uz="Mehmon Sifatida">Try as Guest</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-visual">
+                        <div class="tense-cards">
+                            <div class="tense-card present">
+                                <div class="card-icon"><i class="fas fa-clock"></i></div>
+                                <div class="card-title">Present</div>
+                                <div class="card-subtitle">4 Tenses</div>
+                            </div>
+                            <div class="tense-card past">
+                                <div class="card-icon"><i class="fas fa-history"></i></div>
+                                <div class="card-title">Past</div>
+                                <div class="card-subtitle">4 Tenses</div>
+                            </div>
+                            <div class="tense-card future">
+                                <div class="card-icon"><i class="fas fa-arrow-right"></i></div>
+                                <div class="card-title">Future</div>
+                                <div class="card-subtitle">4 Tenses</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features Section -->
+            <section class="features-section">
+                <div class="section-container">
+                    <h2 class="section-title" data-en="Why Choose Our Platform?" data-uz="Nima Uchun Bizni Tanlash Kerak?">
+                        Why Choose Our Platform?
+                    </h2>
+                    
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h3 data-en="Interactive Learning" data-uz="Interaktiv O'rganish">Interactive Learning</h3>
+                            <p data-en="Engage with dynamic content, real-time feedback, and personalized progress tracking" data-uz="Dinamik kontent, real vaqt fikr-mulohazalari va shaxsiy taraqqiyotni kuzatish">
+                                Engage with dynamic content, real-time feedback, and personalized progress tracking
+                            </p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-quiz"></i>
+                            </div>
+                            <h3 data-en="Comprehensive Tests" data-uz="To'liq Testlar">Comprehensive Tests</h3>
+                            <p data-en="Over 120 carefully crafted questions covering all aspects of English tenses" data-uz="Ingliz tili zamonlarining barcha jihatlarini qamrab oluvchi 120 dan ortiq savol">
+                                Over 120 carefully crafted questions covering all aspects of English tenses
+                            </p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-magic"></i>
+                            </div>
+                            <h3 data-en="Sentence Generator" data-uz="Gap Generatori">Sentence Generator</h3>
+                            <p data-en="Practice with unlimited sentence patterns and examples for each tense" data-uz="Har bir zamon uchun cheksiz gap namujalari va misollar bilan mashq qiling">
+                                Practice with unlimited sentence patterns and examples for each tense
+                            </p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-language"></i>
+                            </div>
+                            <h3 data-en="Bilingual Support" data-uz="Ikki Tilli Qo'llab-quvvatlash">Bilingual Support</h3>
+                            <p data-en="Learn in English with Uzbek translations and explanations" data-uz="Ingliz tilida o'rganing, o'zbek tilidagi tarjima va tushuntirishlar bilan">
+                                Learn in English with Uzbek translations and explanations
+                            </p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h3 data-en="Mobile Friendly" data-uz="Mobil Qurilmalarga Mos">Mobile Friendly</h3>
+                            <p data-en="Learn anywhere, anytime with our fully responsive mobile design" data-uz="To'liq javobgar mobil dizayn bilan istalgan joyda va vaqtda o'rganing">
+                                Learn anywhere, anytime with our fully responsive mobile design
+                            </p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3 data-en="Progress Tracking" data-uz="Taraqqiyotni Kuzatish">Progress Tracking</h3>
+                            <p data-en="Monitor your learning progress with detailed analytics and scoring" data-uz="Batafsil tahlil va baholash bilan o'qish jarayoningizni kuzatib boring">
+                                Monitor your learning progress with detailed analytics and scoring
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Login Modal -->
+        <div id="loginModal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 data-en="Welcome Back!" data-uz="Xush Kelibsiz!">Welcome Back!</h2>
+                    <button class="modal-close" onclick="closeModal('loginModal')">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                
+                <div class="modal-body">
+                    <form class="login-form" onsubmit="handleLogin(event)">
+                        <div class="form-group">
+                            <label data-en="Name" data-uz="Ism">Name</label>
+                            <input type="text" id="userName" placeholder="Enter your name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label data-en="Email (Optional)" data-uz="Email (Ixtiyoriy)">Email (Optional)</label>
+                            <input type="email" id="userEmail" placeholder="Enter your email">
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="submit" class="primary-btn">
+                                <i class="fas fa-sign-in-alt"></i>
+                                <span data-en="Start Learning" data-uz="O'rganishni Boshlash">Start Learning</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Guest Modal -->
+        <div id="guestModal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 data-en="Guest Access" data-uz="Mehmon Kirishi">Guest Access</h2>
+                    <button class="modal-close" onclick="closeModal('guestModal')">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                
+                <div class="modal-body">
+                    <div class="guest-info">
+                        <div class="info-icon">
+                            <i class="fas fa-info-circle"></i>
+                        </div>
+                        <p data-en="As a guest, you can explore all features but your progress won't be saved." data-uz="Mehmon sifatida siz barcha imkoniyatlardan foydalanishingiz mumkin, ammo jarayoningiz saqlanmaydi.">
+                            As a guest, you can explore all features but your progress won't be saved.
+                        </p>
+                        
+                        <div class="guest-actions">
+                            <button class="primary-btn" onclick="enterAsGuest()">
+                                <i class="fas fa-play"></i>
+                                <span data-en="Continue as Guest" data-uz="Mehmon Sifatida Davom Etish">Continue as Guest</span>
+                            </button>
+                            <button class="secondary-btn" onclick="closeModal('guestModal')">
+                                <i class="fas fa-user-plus"></i>
+                                <span data-en="Create Account" data-uz="Hisob Yaratish">Create Account</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="landing-script.js"></script>
+</body>
+</html>
